@@ -1,0 +1,615 @@
+{
+  "type": "bundle",
+  "id": "bundle--ae04cc6d-325d-4bef-a17b-4d08d97db145",
+  "spec_version": "2.1",
+  "created": "2026-12-10T01:08:47.549Z",
+  "modified": "2026-12-10T01:08:47.549Z",
+  "objects": [
+    {
+      "type": "extension-definition",
+      "id": "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "spec_version": "2.1",
+      "created": "2022-08-02T19:34:35.143Z",
+      "modified": "2022-08-02T19:34:35.143Z",
+      "name": "Attack Flow",
+      "description": "Extends STIX 2.1 with features to create Attack Flows.",
+      "created_by_ref": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "schema": "https://center-for-threat-informed-defense.github.io/attack-flow/stix/attack-flow-schema-2.0.0.json",
+      "version": "2.0.0",
+      "extension_types": [
+        "new-sdo"
+      ],
+      "external_references": [
+        {
+          "source_name": "Documentation",
+          "description": "Documentation for Attack Flow",
+          "url": "https://center-for-threat-informed-defense.github.io/attack-flow"
+        },
+        {
+          "source_name": "GitHub",
+          "description": "Source code repository for Attack Flow",
+          "url": "https://github.com/center-for-threat-informed-defense/attack-flow"
+        }
+      ]
+    },
+    {
+      "type": "identity",
+      "id": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "spec_version": "2.1",
+      "created": "2022-08-02T19:34:35.143Z",
+      "modified": "2022-08-02T19:34:35.143Z",
+      "created_by_ref": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "name": "MITRE Center for Threat-Informed Defense",
+      "identity_class": "organization"
+    },
+    {
+      "type": "attack-flow",
+      "id": "attack-flow--b54ff3ea-a418-4a3d-9e23-01f4239eb4cc",
+      "spec_version": "2.1",
+      "created": "2026-12-09T00:00:00.000Z",
+      "modified": "2026-12-10T01:08:47.550Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "created_by_ref": "identity--3b3c3102-7972-4cac-881e-73bbf1c50c1d",
+      "start_refs": [
+        "attack-action--4b93bcfb-1519-4c33-9faa-9342f0ef5c80"
+      ],
+      "name": "Kali365 · Modelo didáctico de ataque",
+      "description": "Cadena simplificada de Kali365 (phishing como servicio que roba tokens de Microsoft 365) y sus oportunidades defensivas. Escenario pedagógico: la víctima es «Empresa Demo S.A.S.», una organización ficticia; los indicadores también son ficticios (dominios .example y direcciones IP de documentación). Etiquetas: OBSERVADO = lo documentan las fuentes; INFERIDO = deducción razonable que falta comprobar; SIMULADO = ejercicio autorizado de laboratorio; CONTROL = medida defensiva. Fuentes: FBI IC3 PSA I-052126-PSA (21/05/2026) y MITRE ATT&CK S9044. TLP:CLEAR.",
+      "scope": "incident",
+      "classification": {
+        "marking": "tlp-clear",
+        "group": null
+      },
+      "ttp_frameworks": {
+        "ENT": true,
+        "MOB": true,
+        "ICS": true
+      },
+      "external_references": [
+        {
+          "source_name": "FBI IC3",
+          "description": "PSA I-052126-PSA: Kali365 Phishing-as-a-Service Kit Hijacks Microsoft 365 Access Tokens (21/05/2026)",
+          "url": "https://www.ic3.gov/PSA/2026/PSA260521"
+        },
+        {
+          "source_name": "MITRE ATT&CK",
+          "description": "Software S9044: Kali365",
+          "url": "https://attack.mitre.org/software/S9044/"
+        }
+      ]
+    },
+    {
+      "type": "identity",
+      "id": "identity--3b3c3102-7972-4cac-881e-73bbf1c50c1d",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.549Z",
+      "modified": "2026-12-10T01:08:47.549Z",
+      "name": "Jhon Fredy León García",
+      "identity_class": "individual"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--4b93bcfb-1519-4c33-9faa-9342f0ef5c80",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.550Z",
+      "modified": "2026-12-10T01:08:47.550Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Envía un correo que suplanta un documento compartido",
+      "tactic_id": "TA0001",
+      "tactic_ref": "x-mitre-tactic--ffd5bcee-6e16-4dd2-8eca-7b3beedf33ca",
+      "technique_id": "T1566.002",
+      "technique_ref": "attack-pattern--2b742742-28c3-4e1b-bab7-8350d6300fa7",
+      "description": "[OBSERVADO] Correo con enlace o adjunto que imita SharePoint, OneDrive, Teams o DocuSign. En el ejercicio llega a la tesorería de Empresa Demo desde documentos-compartidos[.]example (ficticio).",
+      "confidence": 100,
+      "tags": {
+        "OBSERVADO": true
+      },
+      "effect_refs": [
+        "attack-action--629439c7-87ff-408d-8b41-9da91b9a59b0"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--629439c7-87ff-408d-8b41-9da91b9a59b0",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "La página falsa muestra un código y pide escribirlo",
+      "tactic_id": "TA0002",
+      "tactic_ref": "x-mitre-tactic--4ca45d45-df4d-4613-8980-bac22d278fa5",
+      "technique_id": "T1204",
+      "technique_ref": "attack-pattern--8c32eb4d-805f-4fc5-bf60-c4d476c131b5",
+      "description": "[OBSERVADO] La página genera en ese momento un código real de Microsoft y le pide a la víctima que lo escriba en la página legítima de verificación «para ver el documento».",
+      "confidence": 100,
+      "tags": {
+        "OBSERVADO": true
+      },
+      "effect_refs": [
+        "attack-action--2e47f7f9-4efa-4e0e-bb92-c8e9c6144c9c",
+        "attack-action--5ae63f1b-a472-45cb-98d7-253522f94342"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--2e47f7f9-4efa-4e0e-bb92-c8e9c6144c9c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Modo código: la víctima aprueba su MFA y el atacante recibe tokens",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1528",
+      "technique_ref": "attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a",
+      "description": "[OBSERVADO] Al escribir el código y completar su MFA real, la víctima autoriza sin saberlo el dispositivo del atacante, que recibe tokens de acceso y renovación.",
+      "confidence": 100,
+      "tags": {
+        "OBSERVADO": true
+      },
+      "asset_refs": [
+        "attack-asset--111d4cd0-b134-404a-8ba9-5485f13cb16a"
+      ],
+      "effect_refs": [
+        "attack-operator--6677d4da-ad57-4d6d-9986-779477d29752"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--5ae63f1b-a472-45cb-98d7-253522f94342",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Variante intermediaria: roba la cookie de sesión",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1539",
+      "technique_ref": "attack-pattern--10ffac09-e42d-4f56-ab20-db94c67d76ff",
+      "description": "[OBSERVADO] La página hace de intermediaria con el servicio legítimo (AiTM) y se queda con la cookie de sesión, que el atacante reutiliza.",
+      "confidence": 100,
+      "tags": {
+        "OBSERVADO": true
+      },
+      "asset_refs": [
+        "attack-asset--111d4cd0-b134-404a-8ba9-5485f13cb16a"
+      ],
+      "effect_refs": [
+        "attack-operator--6677d4da-ad57-4d6d-9986-779477d29752"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--96cac0d4-86d0-4084-8132-a1a682ce3b68",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Entra al buzón con la identidad robada",
+      "tactic_id": "TA0008",
+      "tactic_ref": "x-mitre-tactic--7141578b-e50b-4dcc-bfa4-08a8dd689e9e",
+      "technique_id": "T1550.001",
+      "technique_ref": "attack-pattern--f005e783-57d4-4837-88ad-dbe7faee1c51",
+      "description": "[OBSERVADO] Usa el token o la cookie para abrir Outlook, Teams y OneDrive sin contraseña ni MFA nuevos. En el ejercicio, la sesión llega desde 203.0.113[.]25 (IP de documentación, ficticia).",
+      "confidence": 100,
+      "tags": {
+        "OBSERVADO": true
+      },
+      "asset_refs": [
+        "attack-asset--4a6fd894-d101-4aa7-809c-7349a5d646e5"
+      ],
+      "effect_refs": [
+        "attack-action--969921ae-435b-486d-914e-9db496766311",
+        "attack-operator--6597059d-c79f-4977-8055-f7f0ae6c76ff"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--969921ae-435b-486d-914e-9db496766311",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Crea reglas de buzón que esconden las alertas",
+      "tactic_id": "TA0005",
+      "tactic_ref": "x-mitre-tactic--78b23412-0651-46d7-a540-170a1ce8bd5a",
+      "technique_id": "T1564.008",
+      "technique_ref": "attack-pattern--0cf55441-b176-4332-89e7-2c4c7799d0ff",
+      "description": "[OBSERVADO] Reglas que mueven y marcan como leídos los correos con palabras como «phish», «spam» o «SharePoint», para que la víctima no vea los avisos de seguridad.",
+      "confidence": 100,
+      "tags": {
+        "OBSERVADO": true
+      },
+      "asset_refs": [
+        "attack-asset--4a6fd894-d101-4aa7-809c-7349a5d646e5"
+      ],
+      "effect_refs": [
+        "attack-operator--6597059d-c79f-4977-8055-f7f0ae6c76ff"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--7eacab1a-8e24-42ce-bcc2-2f631d9addf8",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Pide un pago a un proveedor con un correo escrito por la IA del kit (BEC)",
+      "description": "[INFERIDO] MITRE documenta que el kit trae IA que redacta respuestas para fraude de correo empresarial (BEC). Que ocurra en Empresa Demo es una inferencia del ejercicio. Sin ID de ATT&CK forzado.",
+      "confidence": 70,
+      "tags": {
+        "INFERIDO": true
+      },
+      "asset_refs": [
+        "attack-asset--4379879d-e328-4eb1-9385-01098aec339a"
+      ]
+    },
+    {
+      "type": "attack-asset",
+      "id": "attack-asset--111d4cd0-b134-404a-8ba9-5485f13cb16a",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: token y sesión de Microsoft 365",
+      "description": "[OBSERVADO] Tokens de acceso y renovación o cookie de sesión de la cuenta de tesorería (ficticia).",
+      "tags": {
+        "OBSERVADO": true
+      }
+    },
+    {
+      "type": "attack-asset",
+      "id": "attack-asset--4a6fd894-d101-4aa7-809c-7349a5d646e5",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: buzón de la tesorería",
+      "description": "[OBSERVADO] Correo de la víctima y, desde ahí, contactos y conversaciones con proveedores.",
+      "tags": {
+        "OBSERVADO": true
+      }
+    },
+    {
+      "type": "attack-asset",
+      "id": "attack-asset--4379879d-e328-4eb1-9385-01098aec339a",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Activo: pagos a proveedores",
+      "description": "[INFERIDO] Decisiones de pago y confianza de los proveedores de Empresa Demo (ficticia).",
+      "tags": {
+        "INFERIDO": true
+      }
+    },
+    {
+      "type": "attack-condition",
+      "id": "attack-condition--f03e2eb0-3ef5-4014-98aa-299e1bcacef8",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "Sesión válida: el token o la cookie robados siguen vigentes",
+      "tags": {
+        "OBSERVADO": true
+      },
+      "on_true_refs": [
+        "attack-action--96cac0d4-86d0-4084-8132-a1a682ce3b68"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--6677d4da-ad57-4d6d-9986-779477d29752",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-condition--f03e2eb0-3ef5-4014-98aa-299e1bcacef8"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--6597059d-c79f-4977-8055-f7f0ae6c76ff",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "AND",
+      "effect_refs": [
+        "attack-action--7eacab1a-8e24-42ce-bcc2-2f631d9addf8"
+      ]
+    },
+    {
+      "type": "x-mitigation",
+      "id": "x-mitigation--924e2967-643c-439a-b0be-596ec4d3f31b",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-mitigation"
+      ],
+      "name": "Capacitar: nunca escribir un código para «ver un documento»",
+      "mitigation_id": "M1017",
+      "x_description": "[CONTROL] Formación con ejemplos reales del engaño del código de dispositivo.",
+      "x_system": "Programa de concientización",
+      "x_tags": {
+        "CONTROL": true
+      }
+    },
+    {
+      "type": "x-mitigation",
+      "id": "x-mitigation--3de911bb-ec92-4caa-ba52-9b0b7bb51d05",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.551Z",
+      "modified": "2026-12-10T01:08:47.551Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-mitigation"
+      ],
+      "name": "Bloquear el inicio de sesión por código de dispositivo",
+      "x_description": "[CONTROL] Política de Acceso Condicional que bloquea el flujo de código de dispositivo, con excepciones auditadas. Ojo: no frena la variante que roba la cookie.",
+      "x_system": "Microsoft Entra ID",
+      "x_tags": {
+        "CONTROL": true
+      }
+    },
+    {
+      "type": "x-mitigation",
+      "id": "x-mitigation--b198295f-673d-4b15-8afe-77ff19714c5c",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-mitigation"
+      ],
+      "name": "Confirmar pagos y cambios de cuenta por otro canal",
+      "x_description": "[CONTROL] Ningún pago ni cambio de datos bancarios pedido por correo se ejecuta sin confirmarlo por teléfono u otro canal ya conocido.",
+      "x_system": "Proceso de tesorería",
+      "x_tags": {
+        "CONTROL": true
+      }
+    },
+    {
+      "type": "x-detection",
+      "id": "x-detection--54a39559-a3be-465b-97fa-0d4b52bcb278",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-detection"
+      ],
+      "name": "Uso anómalo del token: inicio de sesión desde IP o dispositivo nuevo",
+      "x_description": "[CONTROL] Alerta si la cuenta usa un token desde una IP, un país o un dispositivo que nunca había usado, o justo después de un inicio por código de dispositivo.",
+      "x_system": "Registros de inicio de sesión de Microsoft Entra ID",
+      "x_tags": {
+        "CONTROL": true
+      }
+    },
+    {
+      "type": "x-detection",
+      "id": "x-detection--0a91c4d0-449d-404f-b7fd-6c70c7ff0251",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-detection"
+      ],
+      "name": "Reglas de buzón nuevas que esconden correos",
+      "x_description": "[CONTROL] Alerta cuando se crea una regla que mueve o marca como leídos correos con palabras como «phish», «spam» o «SharePoint».",
+      "x_system": "Registro de auditoría de Exchange Online",
+      "x_tags": {
+        "CONTROL": true
+      }
+    },
+    {
+      "type": "x-countermeasure",
+      "id": "x-countermeasure--b9584541-9b54-496e-bc5e-266fd76c2ffa",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-countermeasure"
+      ],
+      "x_countermeasure_id": "[D3F] D3-ST Session Termination",
+      "name": "Terminar sesión: revocar sesiones y tokens del usuario",
+      "x_description": "[CONTROL] D3FEND D3-ST (Session Termination). Ante la alerta, se revocan todas las sesiones y tokens de renovación de la cuenta y se pide un nuevo inicio de sesión.",
+      "x_tags": {
+        "CONTROL": true
+      }
+    },
+    {
+      "type": "x-red-team-test",
+      "id": "x-red-team-test--04654b48-0604-4a8d-b0cc-86d767021f95",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "labels": [
+        "x-red-team-test"
+      ],
+      "name": "Prueba autorizada: simulacro de phishing por código de dispositivo",
+      "x_description": "[SIMULADO] Con autorización escrita y una cuenta de prueba, el equipo rojo envía un simulacro de «documento compartido». Se mide: ¿el Acceso Condicional bloquea el código? ¿llega la alerta de uso anómalo? ¿se revocan las sesiones a tiempo? Nunca contra cuentas reales ni sistemas de terceros.",
+      "x_platforms": {
+        "office-365": true,
+        "azure-ad": true
+      },
+      "x_executor": "Manual",
+      "x_elevation_required": false,
+      "x_tags": {
+        "SIMULADO": true
+      }
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--0a36801c-0694-473c-8eb1-370d0ff5186a",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "mitigates",
+      "source_ref": "x-mitigation--924e2967-643c-439a-b0be-596ec4d3f31b",
+      "target_ref": "attack-action--629439c7-87ff-408d-8b41-9da91b9a59b0"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--1da8685c-4542-4ec6-9290-22f31c1d623e",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "mitigates",
+      "source_ref": "x-mitigation--3de911bb-ec92-4caa-ba52-9b0b7bb51d05",
+      "target_ref": "attack-action--2e47f7f9-4efa-4e0e-bb92-c8e9c6144c9c"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ce7d89d7-3e63-4053-8b8f-290f7640aa15",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "mitigates",
+      "source_ref": "x-mitigation--b198295f-673d-4b15-8afe-77ff19714c5c",
+      "target_ref": "attack-action--7eacab1a-8e24-42ce-bcc2-2f631d9addf8"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--677b534e-310f-4358-8771-cc2e0328ab8b",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "detects",
+      "source_ref": "x-detection--54a39559-a3be-465b-97fa-0d4b52bcb278",
+      "target_ref": "attack-action--96cac0d4-86d0-4084-8132-a1a682ce3b68"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--de3655b0-bfd1-4c0e-824a-185ccefa3ca6",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "detects",
+      "source_ref": "x-detection--0a91c4d0-449d-404f-b7fd-6c70c7ff0251",
+      "target_ref": "attack-action--969921ae-435b-486d-914e-9db496766311"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--6796d904-efdc-456d-9436-eb53aad38c50",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "counters",
+      "source_ref": "x-countermeasure--b9584541-9b54-496e-bc5e-266fd76c2ffa",
+      "target_ref": "attack-condition--f03e2eb0-3ef5-4014-98aa-299e1bcacef8"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a9cf3948-6c51-40eb-a7fd-1d5bcdfe3b2b",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "tests",
+      "source_ref": "x-red-team-test--04654b48-0604-4a8d-b0cc-86d767021f95",
+      "target_ref": "x-mitigation--3de911bb-ec92-4caa-ba52-9b0b7bb51d05"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a5e19e87-f797-4a6f-9448-01d190a55f39",
+      "spec_version": "2.1",
+      "created": "2026-12-10T01:08:47.552Z",
+      "modified": "2026-12-10T01:08:47.552Z",
+      "relationship_type": "tests",
+      "source_ref": "x-red-team-test--04654b48-0604-4a8d-b0cc-86d767021f95",
+      "target_ref": "x-detection--54a39559-a3be-465b-97fa-0d4b52bcb278"
+    }
+  ]
+}

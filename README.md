@@ -21,7 +21,7 @@ Ciberseguridad **proactiva** para sistemas de Inteligencia Artificial con la met
 | 02 · Cómo piensa un adversario | [Anatomía del ataque: agente de IA vs. gobierno australiano](ejercicios/m2s1-anatomia-agente-openai-australia.md) · **[Entregable del módulo: mapa del ecosistema criminal + brief (Kali365)](modulo-02/README.md)** | ✅ |
 | Laboratorio 2 · Investigador de incidentes | [Reconstruir sin inventar: agente de OpenAI vs. Medicare](laboratorios/lab-02-investigador-incidentes.md) · [Línea de tiempo (Excalidraw)](laboratorios/lab-02-linea-de-tiempo.excalidraw) | ✅ |
 | Aporte proactivo 01 · Kali365 | [Tokens delegados como superficie de ataque](aporte-proactivo-01-kali365/README.md): [reporte técnico](aporte-proactivo-01-kali365/reporte-tecnico.md) · [reporte sencillo](aporte-proactivo-01-kali365/reporte-sencillo.md) | ✅ |
-| 03 · MITRE ATT&CK y Attack Flow | Primer Attack Flow | ⏳ |
+| 03 · MITRE ATT&CK y Attack Flow | **[Laboratorio «Construyan su Kali365»: Attack Flow con defensas](modulo-03/README.md)** · Reto 1 (pendiente) | ✅ / ⏳ |
 | 04 · Threat Intelligence | Threat Intelligence Brief #1 | ⏳ |
 | 05 · SOC básico | Caso de investigación #1 | ⏳ |
 | 06 · Empresa comprometida | Informe de incidente + flow | ⏳ |
